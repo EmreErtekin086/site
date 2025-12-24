@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil</title>
+    <style>
+        body {
+            font-family: Inter, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            padding: 40px;
+        }
+        .card {
+            max-width: 500px;
+            margin: auto;
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 20px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .item {
+            margin: 12px 0;
+        }
+        .badge {
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+        }
+        .admin { background: #6366f1; }
+        .user { background: #10b981; }
+        .ban { background: #ef4444; }
+        .active { background: #22c55e; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <a href="/magaza" class="back-link">← Mağazaya Geri Dön</a>
+    <h1>👤 {{ username }}</h1>
+
+    <div class="item">
+        Rol:
+        <span class="badge {{ role }}">{{ role }}</span>
+    </div>
+
+    <div class="item">
+        Hesap Durumu:
+        {% if banned %}
+            <span class="badge ban">Banlı</span>
+        {% elif not active %}
+            <span class="badge ban">Pasif</span>
+        {% else %}
+            <span class="badge active">Aktif</span>
+        {% endif %}
+    </div>
+
+    <div class="item">
+        Kayıt Tarihi: {{ created_at }}
+    </div>
+
+    <div class="item">
+        Satın Alma Sayısı: {{ purchase_count }}
+    </div>
+
+    <div class="item">
+        Destek Talebi Sayısı: {{ support_count }}
+    </div>
+
+    <br>
+
+    <a href="/logout">🚪 Çıkış Yap</a>
+    
+</div>
+
+</body>
+</html>

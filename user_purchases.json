@@ -1,0 +1,962 @@
+{
+  "728eee82f70d4adb03f1d2237aab7b0b": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "timestamp": "2025-12-11T21:12:09.909439",
+        "product_name": "Carnivorous Plant"
+      },
+      {
+        "product_id": "6",
+        "timestamp": "2025-12-11T21:24:02.627778",
+        "product_name": "Crystal Ball"
+      },
+      {
+        "product_id": "1",
+        "timestamp": "2025-12-11T21:52:56.095896",
+        "product_name": "Mystical Spell Book"
+      },
+      {
+        "product_id": "10",
+        "timestamp": "2025-12-11T21:56:31.730418",
+        "product_name": "Ayısıgı tozu"
+      }
+    ]
+  },
+  "e9028ae173361767c25d304353427d19": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "timestamp": "2025-12-11T21:13:12.981845",
+        "product_name": "Carnivorous Plant"
+      },
+      {
+        "product_id": "3",
+        "timestamp": "2025-12-11T22:02:12.164055",
+        "product_name": "Ancient Grimoire"
+      },
+      {
+        "product_id": "1",
+        "timestamp": "2025-12-11T22:32:15.349552",
+        "product_name": "Mystical Spell Book"
+      },
+      {
+        "product_id": "8",
+        "timestamp": "2025-12-11T22:32:17.873313",
+        "product_name": "Venus Flytrap"
+      },
+      {
+        "product_id": "7",
+        "timestamp": "2025-12-11T22:32:20.071657",
+        "product_name": "Magic Wand"
+      },
+      {
+        "product_id": "4",
+        "timestamp": "2025-12-11T22:34:16.629823",
+        "product_name": "Enchanted Succulent"
+      },
+      {
+        "product_id": "12",
+        "timestamp": "2025-12-11T22:34:21.592961",
+        "product_name": "sihirli elf sapkası"
+      },
+      {
+        "product_id": "9",
+        "timestamp": "2025-12-11T22:34:24.905567",
+        "product_name": "gorunmezlik iksiri"
+      }
+    ]
+  },
+  "5b90826dc6fd35f38b67b13cce9acb2b": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "timestamp": "2025-12-11T22:15:43.113648",
+        "product_name": "Carnivorous Plant"
+      },
+      {
+        "product_id": "1",
+        "timestamp": "2025-12-11T22:19:49.071952",
+        "product_name": "Mystical Spell Book"
+      }
+    ]
+  },
+  "cc9d9aadd05c48d19445dcd764b2ba74": {
+    "purchases": [
+      {
+        "product_id": "1",
+        "timestamp": "2025-12-12T20:37:01.050455",
+        "product_name": "Mystical Spell Book"
+      },
+      {
+        "product_id": "2",
+        "timestamp": "2025-12-12T20:39:10.107988",
+        "product_name": "Carnivorous Plant"
+      },
+      {
+        "product_id": "3",
+        "timestamp": "2025-12-12T20:39:11.379528",
+        "product_name": "Ancient Grimoire"
+      },
+      {
+        "product_id": "5",
+        "timestamp": "2025-12-12T20:39:46.299888",
+        "product_name": "Potion Making Kit"
+      },
+      {
+        "product_id": "5",
+        "timestamp": "2025-12-12T21:18:13.580561",
+        "product_name": "Potion Making Kit"
+      },
+      {
+        "product_id": "2",
+        "timestamp": "2025-12-12T21:18:32.124229",
+        "product_name": "Carnivorous Plant"
+      },
+      {
+        "product_id": "1",
+        "timestamp": "2025-12-12T21:58:59.328869",
+        "product_name": "Mystical Spell Book"
+      }
+    ]
+  },
+  "6062288fd57d254b4cb2e178c26e1354": {
+    "purchases": [
+      {
+        "product_id": "14",
+        "timestamp": "2025-12-12T20:39:46.797384",
+        "product_name": "5x hiz"
+      }
+    ]
+  },
+  "91e17cb33126c169d1910ec94f281ab8": {
+    "purchases": [
+      {
+        "product_id": "1",
+        "timestamp": "2025-12-12T21:10:09.790390",
+        "product_name": "Mystical Spell Book"
+      },
+      {
+        "product_id": "3",
+        "timestamp": "2025-12-12T21:10:15.109697",
+        "product_name": "Ancient Grimoire"
+      },
+      {
+        "product_id": "2",
+        "timestamp": "2025-12-12T21:19:55.282461",
+        "product_name": "Carnivorous Plant"
+      }
+    ]
+  },
+  "76d8ccd1037f89b75ed9b7d12dae78cf": {
+    "purchases": [
+      {
+        "product_id": "15",
+        "timestamp": "2025-12-12T21:18:15.610705",
+        "product_name": "buyu bombasi"
+      },
+      {
+        "product_id": "13",
+        "timestamp": "2025-12-12T21:21:21.443912",
+        "product_name": "Ates Kılıcı"
+      },
+      {
+        "product_id": "9",
+        "timestamp": "2025-12-12T21:21:25.839982",
+        "product_name": "gorunmezlik iksiri"
+      },
+      {
+        "product_id": "1",
+        "timestamp": "2025-12-12T21:59:00.432345",
+        "product_name": "Mystical Spell Book"
+      }
+    ]
+  },
+  "user_1": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "timestamp": "2025-12-12T22:40:16.611183",
+        "product_name": "Carnivorous Plant"
+      }
+    ]
+  },
+  "user_2": {
+    "purchases": [
+      {
+        "product_id": "1",
+        "timestamp": "2025-12-12T22:40:36.058073",
+        "product_name": "Mystical Spell Book"
+      },
+      {
+        "product_id": "17",
+        "timestamp": "2025-12-12T22:43:54.091174",
+        "product_name": "Harita"
+      },
+      {
+        "product_id": "6",
+        "timestamp": "2025-12-12T22:43:59.197092",
+        "product_name": "Crystal Ball"
+      },
+      {
+        "product_id": "7",
+        "timestamp": "2025-12-12T22:44:01.513757",
+        "product_name": "Magic Wand"
+      },
+      {
+        "product_id": "5",
+        "timestamp": "2025-12-12T22:44:05.638256",
+        "product_name": "Potion Making Kit"
+      },
+      {
+        "product_id": "9",
+        "timestamp": "2025-12-12T22:44:07.819397",
+        "product_name": "Görünmezlik İksiri"
+      },
+      {
+        "product_id": "10",
+        "timestamp": "2025-12-12T22:44:09.341422",
+        "product_name": "Ay Işığı Tozu"
+      },
+      {
+        "product_id": "12",
+        "timestamp": "2025-12-12T22:49:01.255721",
+        "product_name": "Sihirli Elf Şapkası"
+      },
+      {
+        "product_id": "3",
+        "timestamp": "2025-12-12T22:49:08.690897",
+        "product_name": "Ancient Grimoire"
+      }
+    ]
+  },
+  "user_4": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "timestamp": "2025-12-12T22:41:43.864007",
+        "product_name": "Carnivorous Plant"
+      },
+      {
+        "product_id": "17",
+        "timestamp": "2025-12-12T22:45:59.016194",
+        "product_name": "Harita"
+      }
+    ]
+  },
+  "9c82ee9d3195632fa6d5bf01bcce63d2": {
+    "purchases": [
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-13T21:47:57.631141"
+      }
+    ]
+  },
+  "04eab2042152b553b0ce474f834a81ff": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-13T21:48:07.621299"
+      }
+    ]
+  },
+  "d4616c8b15b599b98cc150a5c8c87d9f": {
+    "purchases": [
+      {
+        "product_id": "14",
+        "product_name": "5x Hız",
+        "timestamp": "2025-12-13T22:16:14.766559"
+      }
+    ]
+  },
+  "5d18c4a67ab1f9e4b3a5d9195df59751": {
+    "purchases": [
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-13T22:16:47.455068"
+      },
+      {
+        "product_id": "3",
+        "product_name": "Ancient Grimoire",
+        "timestamp": "2025-12-13T22:16:50.721147"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-13T22:20:59.581595"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-13T22:21:13.563651"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-13T22:33:30.978221"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-13T22:37:31.072177"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-13T22:37:45.197428"
+      }
+    ]
+  },
+  "f22e73577e8e8607874fb97b353d7944": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-13T22:21:02.409624"
+      },
+      {
+        "product_id": "17",
+        "product_name": "Harita",
+        "timestamp": "2025-12-13T22:21:47.326135"
+      }
+    ]
+  },
+  "a407014e15758ddcff2e5d92eb1fdb55": {
+    "purchases": [
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-13T22:54:11.400071"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-13T22:55:09.782089"
+      }
+    ]
+  },
+  "63eaafae0d49b5593d5fa941a6b90eb6": {
+    "purchases": [
+      {
+        "product_id": "3",
+        "product_name": "Ancient Grimoire",
+        "timestamp": "2025-12-14T15:35:27.082188"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-14T15:35:42.874041"
+      },
+      {
+        "product_id": "3",
+        "product_name": "Ancient Grimoire",
+        "timestamp": "2025-12-14T15:35:45.722824"
+      }
+    ]
+  },
+  "2bce3a146fbd12d829e908f5ac280c26": {
+    "purchases": [
+      {
+        "product_id": "18",
+        "product_name": "ucma",
+        "timestamp": "2025-12-15T19:31:54.623365"
+      },
+      {
+        "product_id": "18",
+        "product_name": "ucma",
+        "timestamp": "2025-12-15T19:32:50.635026"
+      },
+      {
+        "product_id": "14",
+        "product_name": "5x Hız",
+        "timestamp": "2025-12-15T19:32:52.100741"
+      }
+    ]
+  },
+  "20f0b427b1d6207071475752242c5785": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-19T19:57:27.093994"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-19T20:22:11.308220"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T20:22:15.496259"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:17.638689"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:18.738868"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:19.308372"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:19.567365"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:19.929266"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:20.125732"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:20.339912"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:20.542245"
+      },
+      {
+        "product_id": "4",
+        "product_name": "Enchanted Succulent",
+        "timestamp": "2025-12-19T20:22:20.747959"
+      },
+      {
+        "product_id": "11",
+        "product_name": "Ejderha Yumurtası",
+        "timestamp": "2025-12-19T20:25:55.955897"
+      },
+      {
+        "product_id": "19",
+        "product_name": "bla bla bla",
+        "timestamp": "2025-12-19T20:31:17.452806"
+      }
+    ]
+  },
+  "95aca1e4ddeeffd30c8d99d01d79fe99": {
+    "purchases": [
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-19T19:57:29.551503"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-19T20:21:22.062212"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-19T20:27:03.303058"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-19T20:48:32.930078"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-19T20:48:38.844964"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-19T20:48:40.819728"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-19T20:49:51.261488"
+      },
+      {
+        "product_id": "3",
+        "product_name": "Ancient Grimoire",
+        "timestamp": "2025-12-19T20:49:53.703387"
+      },
+      {
+        "product_id": "3",
+        "product_name": "Ancient Grimoire",
+        "timestamp": "2025-12-19T20:51:05.978878"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-19T20:51:10.442036"
+      }
+    ]
+  },
+  "4a5f1e747f9c6399d45403956ebe1599": {
+    "purchases": [
+      {
+        "product_id": "22",
+        "product_name": "ateş topu büyüsü",
+        "timestamp": "2025-12-19T20:42:06.781006"
+      },
+      {
+        "product_id": "24",
+        "product_name": "atom bombasi",
+        "timestamp": "2025-12-19T21:21:47.022798"
+      },
+      {
+        "product_id": "24",
+        "product_name": "atom bombasi",
+        "timestamp": "2025-12-19T21:21:52.349387"
+      },
+      {
+        "product_id": "21",
+        "product_name": "spinosorise",
+        "timestamp": "2025-12-19T21:22:32.368598"
+      },
+      {
+        "product_id": "21",
+        "product_name": "spinosorise",
+        "timestamp": "2025-12-19T21:36:06.188133"
+      },
+      {
+        "product_id": "21",
+        "product_name": "spinosorise",
+        "timestamp": "2025-12-19T21:37:09.553638"
+      },
+      {
+        "product_id": "24",
+        "product_name": "atom bombasi",
+        "timestamp": "2025-12-19T21:37:14.923631"
+      },
+      {
+        "product_id": "26",
+        "product_name": "bla bla bla",
+        "timestamp": "2025-12-19T21:37:19.727506"
+      },
+      {
+        "product_id": "25",
+        "product_name": "ahh",
+        "timestamp": "2025-12-19T21:37:23.090386"
+      },
+      {
+        "product_id": "19",
+        "product_name": "bla bla bla",
+        "timestamp": "2025-12-19T21:37:29.568941"
+      },
+      {
+        "product_id": "20",
+        "product_name": "ejdarha(dance ediyor)",
+        "timestamp": "2025-12-19T21:37:33.721960"
+      },
+      {
+        "product_id": "22",
+        "product_name": "ateş topu büyüsü",
+        "timestamp": "2025-12-19T21:37:39.575898"
+      },
+      {
+        "product_id": "23",
+        "product_name": "Bleble",
+        "timestamp": "2025-12-19T21:37:42.240771"
+      }
+    ]
+  },
+  "c2cd9d983262196610b9d26572273088": {
+    "purchases": [
+      {
+        "product_id": "23",
+        "product_name": "Bleble",
+        "timestamp": "2025-12-19T21:02:31.546448"
+      }
+    ]
+  },
+  "53cd0d980392b9f7f334bf86b71bd886": {
+    "purchases": [
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:18.115594"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:18.190256"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:18.362302"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:18.513330"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:18.683723"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:18.850413"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:19.036591"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:19.185845"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-19T21:06:21.395421"
+      },
+      {
+        "product_id": "24",
+        "product_name": "atom bombasi",
+        "timestamp": "2025-12-19T21:21:57.257291"
+      }
+    ]
+  },
+  "54b9743fc859a9195ec4896e5e638bf9": {
+    "purchases": [
+      {
+        "product_id": "3",
+        "product_name": "Ancient Grimoire",
+        "timestamp": "2025-12-20T16:04:29.275796"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T16:04:32.142511"
+      },
+      {
+        "product_id": "7",
+        "product_name": "Magic Wand",
+        "timestamp": "2025-12-20T16:04:33.981558"
+      },
+      {
+        "product_id": "8",
+        "product_name": "Venus Flytrap",
+        "timestamp": "2025-12-20T16:04:35.374416"
+      },
+      {
+        "product_id": "5",
+        "product_name": "Potion Making Kit",
+        "timestamp": "2025-12-20T16:04:37.072382"
+      },
+      {
+        "product_id": "10",
+        "product_name": "Ayışığı Tozu",
+        "timestamp": "2025-12-20T16:04:40.139709"
+      }
+    ]
+  },
+  "3943ff7da700a182af07e14490019eaa": {
+    "purchases": [
+      {
+        "product_id": "26",
+        "product_name": "bla bla bla",
+        "timestamp": "2025-12-20T16:27:08.203802"
+      },
+      {
+        "product_id": "11",
+        "product_name": "Ejderha Yumurtası",
+        "timestamp": "2025-12-20T16:27:26.696246"
+      },
+      {
+        "product_id": "27",
+        "product_name": "orman pusulası",
+        "timestamp": "2025-12-20T16:49:10.919798"
+      },
+      {
+        "product_id": "22",
+        "product_name": "ateş topu büyüsü",
+        "timestamp": "2025-12-20T17:01:47.970470"
+      }
+    ]
+  },
+  "04574ac71f7ed6307ed2de46b5f399b0": {
+    "purchases": [
+      {
+        "product_id": "22",
+        "product_name": "Ejderha",
+        "timestamp": "2025-12-20T18:11:37.234621"
+      },
+      {
+        "product_id": "21",
+        "product_name": "hoca ya gosterceyim urun",
+        "timestamp": "2025-12-20T18:15:32.117509"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:21.535908"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:24.077613"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:25.722009"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:25.987598"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:26.222337"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:26.430753"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:26.670172"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:27.106861"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:27.526860"
+      },
+      {
+        "product_id": "20",
+        "product_name": "poseidon mızrağı",
+        "timestamp": "2025-12-20T20:22:27.768577"
+      }
+    ]
+  },
+  "90a277711b51a37e547d23c5e3c92a50": {
+    "purchases": [
+      {
+        "product_id": "18",
+        "product_name": "ucma",
+        "timestamp": "2025-12-20T20:22:19.935616"
+      }
+    ]
+  },
+  "0ea131d351257b8b335de25e807910f4": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T20:46:37.427680"
+      }
+    ]
+  },
+  "ccb0a8a36be7c61bd4bd976d386dc312": {
+    "purchases": [
+      {
+        "product_id": "19",
+        "product_name": "spinosorise",
+        "timestamp": "2025-12-20T21:01:30.351094"
+      },
+      {
+        "product_id": "19",
+        "product_name": "spinosorise",
+        "timestamp": "2025-12-20T21:01:31.277790"
+      }
+    ]
+  },
+  "238f58b4e82088be6f472b6732141638": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:12:56.005647"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:12:57.207934"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:13:00.021303"
+      },
+      {
+        "product_id": "3",
+        "product_name": "Ancient Grimoire",
+        "timestamp": "2025-12-20T21:13:01.282551"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:13:35.414882"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:13:36.781407"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-20T21:14:13.648226"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:14:49.582275"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:16:09.303951"
+      }
+    ]
+  },
+  "cea33cf75cb008c624a2d64d90dd5ddf": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:16:09.155927"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T21:16:12.601389"
+      },
+      {
+        "product_id": "3",
+        "product_name": "Ancient Grimoire",
+        "timestamp": "2025-12-20T21:16:15.535311"
+      }
+    ]
+  },
+  "arda": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "price": 29.99,
+        "time": "20.12.2025 21:17"
+      }
+    ]
+  },
+  "15e817b03c7d65f8dda8627f17d408cd": {
+    "purchases": [
+      {
+        "product_id": "20",
+        "product_name": "s",
+        "timestamp": "2025-12-20T21:20:56.441678"
+      }
+    ]
+  },
+  "2af90879ca86dbfd5f8713624dd9b40c": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-20T22:45:24.930460"
+      }
+    ]
+  },
+  "e8f1c540d6ad2000277a2a396390c3ac": {
+    "purchases": [
+      {
+        "product_id": "18",
+        "product_name": "ucma",
+        "timestamp": "2025-12-21T16:48:18.692553"
+      }
+    ]
+  },
+  "18e2d5d2cec3c23d2cfb40a2f83d9e5f": {
+    "purchases": [
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:13:51.782885"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:04.973993"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:05.867919"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:06.094709"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:06.283159"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:06.459004"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:06.646753"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:06.829238"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:06.996254"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Carnivorous Plant",
+        "timestamp": "2025-12-21T17:14:07.162028"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-21T17:14:23.126470"
+      },
+      {
+        "product_id": "1",
+        "product_name": "Mystical Spell Book",
+        "timestamp": "2025-12-21T17:14:24.706338"
+      }
+    ]
+  }
+}

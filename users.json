@@ -1,0 +1,55 @@
+{
+  "emre_admin": {
+    "password": "scrypt:32768:8:1$rT9hXVRLdGK9C4AN$abbe02f9e34de191693f10a3b36c88bb8bfe234527ac7c6e6833018552b964644ce48a204a33cb0ed6c7c17b573f74d69171454721f4f2d08924958903d09c00",
+    "role": "admin",
+    "active": true,
+    "banned": false
+  },
+  "farbod123": {
+    "password": "scrypt:32768:8:1$bWG5NEdopTDr2KIq$2af9e3eb5c931b2ea9fbe0ed347ae8a74a0c8b4fb0c15a6bf3706047e06e9b876632e5e36aa195e8bf02ee2fe9ef89bece65cb9dba36c3dbdc6fbd990c5fc3c3",
+    "role": "admin",
+    "banned": false,
+    "active": true
+  },
+  "haha": {
+    "password": "scrypt:32768:8:1$8zGvTfV3jHRz4gwi$6204cab4442efceda49c15996992a47f354b52b0b7d562ca3e20fd9346625612628b0f53b608d448ca4cb60d0c01d698ae8f424f4c5d4ac0f94695e7d181808a",
+    "role": "admin",
+    "active": true,
+    "banned": false
+  },
+  "arda": {
+    "password": "scrypt:32768:8:1$RkAsHMaXzsCWlcBL$307f109fc01a4a9ddf5359f85330b1a69a5fca5d57595f1a00cf779a7c12c43fe54a74f9de01a999a14af5503a1e2cd8c74640345ec1588f6f80d442a9fe0f8a",
+    "role": "admin",
+    "banned": false,
+    "active": true
+  },
+  "e": {
+    "password": "scrypt:32768:8:1$0v7VTxCGZkHd0X2A$7eeb0dcf017957374164c989b47bee2b885ba56b8f3acb799452780f5d56a7059b1671f0b3414d4b80d15d32aa1a52f0a3dfbf5055a7d0bd0d4cf9e02c3fe5e5",
+    "role": "user",
+    "banned": false,
+    "active": true
+  },
+  "emre": {
+    "password": "scrypt:32768:8:1$n4MtddSsnaOwTbpC$31d77acb8a2b019e48c625e0d55a8ec07b8873d36561909eb99e3e314158a8709544ec96da9353de44d77a2f4b150e08e97e2884363cae29e987347bfe76d3d9",
+    "role": "user",
+    "banned": false,
+    "active": true
+  },
+  "iii": {
+    "password": "scrypt:32768:8:1$S5c4jTc0nQ5mI9dr$c5804beaa74b4be380fdc312410ec42695e8987b9b46663d9b68081a678e82590132bf9b5319465509ad464e2c4ff263dc38a0fe25e60103f7a7a195b1f3d072",
+    "role": "user",
+    "active": true
+  },
+  "ardaaa": {
+    "password": "scrypt:32768:8:1$J8squ6xk4Nzyg09j$9938544032640850a0dbb3463c0a2b5de57cf3b880417d30472a436eb50d4f348af3feb8b59680cf5e9700ca9940cfc094b95a248ccf3651dfa4015477644b51",
+    "role": "user",
+    "banned": false,
+    "active": true
+  },
+  "ferbod1234": {
+    "password": "scrypt:32768:8:1$gtVqmSM9au0Lqnxt$596b17babfa6a4ea9207defd501110189a680d8dfede72d0a5bd13ae654d0b695e9809185fb47900448738ea25e003978ff6492de3a9ad6f268e7556fc7fb7a7",
+    "role": "admin",
+    "banned": false,
+    "active": true
+  }
+}

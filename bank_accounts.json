@@ -1,0 +1,80 @@
+{
+  "emre_admin": {
+    "balance": 600.1199999999999,
+    "cards": [],
+    "transactions": [
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:13",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -29.99,
+        "date": "21.12.2025 17:14",
+        "description": "Carnivorous Plant satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -49.99,
+        "date": "21.12.2025 17:14",
+        "description": "Mystical Spell Book satın alındı"
+      },
+      {
+        "type": "purchase",
+        "amount": -49.99,
+        "date": "21.12.2025 17:14",
+        "description": "Mystical Spell Book satın alındı"
+      }
+    ]
+  }
+}
